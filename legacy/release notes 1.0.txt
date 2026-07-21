@@ -1,0 +1,11 @@
+Corrupt Office Data/Text Extract Service V. 1.0
+
+Notes:
+
+My apologies for all the unnecessary files in here but they are all generally useful for corrupt MS Office or Open file recovery or involve earlier vesrions of the script that you might find useful. If you would like access to the hosted files at saveofficedata.com, try downloading them from the links at: http://saveofficedata.com/links.htm.
+
+Again my aplogies for being too lazy to clean up here.  Overall this project is GPL 3, however different execuatbles in here have different licenses: some are not coded by me.  I think you should be able to figure out which license corresponds to which program.  Email me at socrtwo@s2services.com for free suipport or licensing questions and I'll do my best to help out.
+
+Installation:
+
+Rezip these installed files and then unzip them in the root of your web server public folder.  You may need to install some Perl libraries.  Please write me if you encounter errors.

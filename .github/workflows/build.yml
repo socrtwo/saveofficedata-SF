@@ -1,4 +1,4 @@
-name: Lint Corrupt Office Data/Text Extract Service
+name: CI
 
 on:
   push:
@@ -8,26 +8,30 @@ on:
   workflow_dispatch:
 
 jobs:
-  lint:
-    name: PHP Syntax Check
+  test:
+    name: Syntax check & extraction smoke tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Setup PHP
-        uses: shivammathur/setup-php@v2
+      - name: Set up Node
+        uses: actions/setup-node@v4
         with:
-          php-version: '8.2'
+          node-version: '22'
 
-      - name: Check PHP syntax
+      - name: Syntax-check all JavaScript
         run: |
-          echo "Checking PHP files..."
-          errors=0
-          for f in $(find . -name "*.php" | head -100); do
-            php -l "$f" 2>&1 || errors=$((errors + 1))
+          set -e
+          for f in web/*.js scripts/*.mjs; do
+            echo "node --check $f"
+            node --check "$f"
           done
-          if [ $errors -gt 0 ]; then
-            echo "::warning::$errors file(s) had syntax issues"
-          else
-            echo "All PHP files passed syntax check!"
-          fi
+
+      - name: Run extraction smoke tests
+        run: node scripts/test-extract.mjs
+
+      - name: Dry-run release packaging
+        run: |
+          sudo apt-get install -y zip >/dev/null 2>&1 || true
+          bash scripts/build-releases.sh vCI-test
+          test -s dist/SHA256SUMS

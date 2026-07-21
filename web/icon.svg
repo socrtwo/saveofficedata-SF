@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0322"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2e93"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- torn document sheet -->
+  <path d="M150 96h150l62 62v148l-24 18 24 20v72a16 16 0 0 1-16 16H166a16 16 0 0 1-16-16V96z"
+        fill="none" stroke="url(#fg)" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M300 96v62h62" fill="none" stroke="url(#fg)" stroke-width="26" stroke-linejoin="round"/>
+  <!-- rescued text lines -->
+  <line x1="196" y1="230" x2="316" y2="230" stroke="#f5f3ff" stroke-width="24" stroke-linecap="round"/>
+  <line x1="196" y1="288" x2="290" y2="288" stroke="#f5f3ff" stroke-width="24" stroke-linecap="round" opacity="0.8"/>
+  <line x1="196" y1="346" x2="316" y2="346" stroke="#f5f3ff" stroke-width="24" stroke-linecap="round" opacity="0.6"/>
+</svg>

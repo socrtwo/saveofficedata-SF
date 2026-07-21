@@ -34,7 +34,7 @@
     { key: 'savvyoffice',      name: 'Savvy Repair for Microsoft Office',        url: 'https://socrtwo.github.io/savvyoffice-SF/',             handles: ['doc', 'xls', 'ppt', 'docx', 'xlsx', 'pptx'] },
     { key: 'coffice2txt',      name: 'Coffice2txt',                              url: 'https://socrtwo.github.io/coffice2txt-SF/',             handles: ['doc', 'xls', 'ppt', 'docx', 'xlsx', 'pptx'] },
     { key: 'crrptoffcxtrctr',  name: 'Crrptoffcxtrctr (Office extractor)',       url: 'https://socrtwo.github.io/crrptoffcxtrctr-SF/',         handles: ['docx', 'xlsx', 'pptx'] },
-    { key: 'saveofficedata',   name: 'Saveofficedata',                           url: 'https://socrtwo.github.io/saveofficedata-SF/',          handles: ['doc', 'xls', 'ppt'] },
+    { key: 'saveofficedata',   name: 'Save Office Data',                         url: 'https://socrtwo.github.io/saveofficedata-SF/',          handles: ['doc', 'xls', 'ppt', 'docx', 'xlsx', 'pptx', 'odt', 'ods', 'odp', 'rtf', 'txt', 'csv'] },
     { key: 'filefixerbot',     name: 'File Fixer Bot',                           url: 'https://socrtwo.github.io/file-fixer-bot/',             handles: ['*'] },
     { key: 'datarecoverfree',  name: 'Datarecoverfree',                          url: 'https://socrtwo.github.io/datarecoverfree-SF/',         handles: [] },
     { key: 'vistaprevrsrcvr',  name: 'Previous Version Explorer',                url: 'https://socrtwo.github.io/vistaprevrsrcvr-SF/',         handles: [] }
